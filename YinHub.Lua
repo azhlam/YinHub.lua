@@ -6,8 +6,8 @@ local RunService = game:GetService("RunService")
 
 local LocalPlayer = Players.LocalPlayer
 local DISCORD_LINK = "https://discord.gg/qycypeyTDG"
-local GET_KEY_LINK = "https://discord.gg/qycypeyTDG"
-local REQUIRED_KEY = "LamCoDepZai"
+local GET_KEY_LINK = "https://lootdest.org/s?qkWly6sU"
+local REQUIRED_KEY = "-AZHLAM-FREE-FJNK7A28-"
 
 local function runMainScript()
 	loadstring(game:HttpGet("https://flowauth.net/v1/loaders/yinhubbf.lua"))()
